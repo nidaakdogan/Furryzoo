@@ -1,34 +1,34 @@
-# 🐾 Furryzoo
+#  Furryzoo
 
 **Furryzoo**, evcil hayvanlara özel mama, oyuncak ve aksesuarların yer aldığı bir konsept e-ticaret platformudur.  
 Kullanıcı dostu ve sevimli bir alışveriş deneyimi sunmak amacıyla geliştirilmiştir.
 
 ---
 
-## 🚀 Özellikler
+##  Özellikler
 
-- 🐱 **Kategori bazlı ürün listeleme** (Kedi/Köpek ürünleri)
-- 🌸 **Thymeleaf ile dinamik sayfa oluşturma**
-- 🌸 **Spring Boot tabanlı MVC mimarisi**
-- 📄 **HTML + CSS ile frontend tasarım**
-- 📗 **Blog ve bilgilendirici içerik sayfaları**
-
----
-
-## 🔧 Geliştirme Aşamasındaki Özellikler
-
-- 🛒 **Sepet yönetimi** (Ürün ekleme & sepeti görüntüleme)
-- 📦 **Sipariş oluşturma ve yönetimi**
-- 🔐 **Kullanıcı kayıt/giriş sistemi** (Spring Security ile)
+-  **Kategori bazlı ürün listeleme** (Kedi/Köpek ürünleri)
+-  **Thymeleaf ile dinamik sayfa oluşturma**
+-  **Spring Boot tabanlı MVC mimarisi**
+-  **HTML + CSS ile frontend tasarım**
+-  **Blog ve bilgilendirici içerik sayfaları**
 
 ---
 
-## 🧠 Planlanan Özellikler
+##  Geliştirme Aşamasındaki Özellikler
 
-- 🔍 Ürün arama ve filtreleme
-- ⭐ Ürün değerlendirme ve yorum ekleme
-- 🚚 Sipariş durumu takip modülü
-- 📧 E-posta ile sipariş ve bildirim desteği
+-  **Sepet yönetimi** (Ürün ekleme & sepeti görüntüleme)
+-  **Sipariş oluşturma ve yönetimi**
+-  **Kullanıcı kayıt/giriş sistemi** (Spring Security ile)
+
+---
+
+##  Planlanan Özellikler
+
+-  Ürün arama ve filtreleme
+-  Ürün değerlendirme ve yorum ekleme
+-  Sipariş durumu takip modülü
+-  E-posta ile sipariş ve bildirim desteği
 
 
 ---
@@ -47,7 +47,7 @@ Kullanıcı dostu ve sevimli bir alışveriş deneyimi sunmak amacıyla gelişti
 
 ---
 
-## 📁 Proje Yapısı
+##  Proje Yapısı
 
 - `src/main/java/`
   - `com.example.application/`
@@ -62,7 +62,7 @@ Kullanıcı dostu ve sevimli bir alışveriş deneyimi sunmak amacıyla gelişti
 - `pom.xml` → Maven bağımlılık ve proje konfigürasyonu
 - `README.md` → Proje açıklaması ve dokümantasyon
 
-  ## ▶️ Uygulamayı Başlatma
+  ##  Uygulamayı Başlatma
 
 Projeyi çalıştırmak için terminalde aşağıdaki komutları sırasıyla çalıştırın:
 
