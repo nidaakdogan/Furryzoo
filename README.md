@@ -33,7 +33,7 @@ Kullanıcı dostu ve sevimli bir alışveriş deneyimi sunmak amacıyla gelişti
 
 ---
 
-## 🛠 Kullanılan Teknolojiler
+##  Kullanılan Teknolojiler
 
 | Katman           | Teknoloji                              |
 |------------------|-----------------------------------------|
